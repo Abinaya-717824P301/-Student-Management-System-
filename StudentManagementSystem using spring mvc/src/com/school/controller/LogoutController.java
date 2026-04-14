@@ -1,0 +1,26 @@
+package com.school.controller;
+
+import java.io.IOException;
+import javax.servlet.*;
+import javax.servlet.http.*;
+
+public class LogoutController extends HttpServlet {
+
+    private static final long serialVersionUID = 1L;
+
+    protected void doGet(HttpServletRequest request,
+                        HttpServletResponse response)
+            throws ServletException, IOException {
+
+        // 🔐 Destroy session
+        HttpSession session = request.getSession(false);
+        if (session != null) {
+            session.invalidate();
+        }
+
+        // 🔄 Redirect to login page
+        response.sendRedirect(
+            request.getContextPath() + "/view/login.jsp"
+        );
+    }
+}

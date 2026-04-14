@@ -1,0 +1,163 @@
+/* 🌌 GALAXY BACKGROUND */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at 20% 30%, #1a2a6c, #000000 60%);
+    overflow-x: hidden;
+    color: white;
+}
+
+/* ✨ STAR FIELD */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: transparent url('https://www.transparenttextures.com/patterns/stardust.png');
+    animation: moveStars 60s linear infinite;
+    z-index: -1;
+    opacity: 0.5;
+}
+
+@keyframes moveStars {
+    from { transform: translate(0, 0); }
+    to { transform: translate(-500px, -500px); }
+}
+
+/* 🌠 Floating Glow Particles */
+.particle {
+    position: fixed;
+    width: 4px;
+    height: 4px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.7;
+    animation: floatUp 10s linear infinite;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+    10% { opacity: 1; }
+    100% {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+
+/* 💫 GLOWING TEXT */
+.glow-text {
+    color: #00eaff;
+    text-shadow:
+        0 0 5px #00eaff,
+        0 0 10px #00eaff,
+        0 0 20px #0088ff,
+        0 0 40px #0088ff;
+}
+
+/* 🌌 PREMIUM CARDS */
+.premium-card {
+    background: rgba(20, 20, 40, 0.85);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 200, 255, 0.3);
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.4s ease;
+    box-shadow: 0 0 20px rgba(0, 200, 255, 0.2);
+}
+
+.premium-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(0, 200, 255, 0.5);
+}
+
+/* 🚀 Navbar Cosmic Style */
+.navbar-custom {
+    background: linear-gradient(to right, #000000, #0f2027);
+    box-shadow: 0 0 20px #00eaff;
+}
+
+/* 🌌 Buttons */
+.btn-premium {
+    background: linear-gradient(45deg, #00eaff, #0077ff);
+    border: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn-premium:hover {
+    box-shadow: 0 0 15px #00eaff;
+    transform: scale(1.05);
+}
+
+/* 🌠 Hero Section */
+.hero-section {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+}
+
+/* 🌌 Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #000;
+    margin-top: 40px;
+}
+/* 🌌 Cosmic Table - No Full Box */
+.cosmic-table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: separate;
+    border-spacing: 0 15px;   /* space between rows */
+    background: transparent;
+}
+
+/* Remove header background box */
+.cosmic-table thead th {
+    color: #00eaff;
+    font-weight: 600;
+    border: none;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Data row style (only rows have outline) */
+.cosmic-table tbody tr {
+    background: rgba(20, 20, 40, 0.7);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(0, 200, 255, 0.4);
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+/* Make border-radius work on rows */
+.cosmic-table tbody tr td:first-child {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.cosmic-table tbody tr td:last-child {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.cosmic-table tbody tr:hover {
+    box-shadow: 0 0 20px rgba(0, 200, 255, 0.6);
+    transform: scale(1.01);
+}
+
+/* Remove default cell borders */
+.cosmic-table td {
+    padding: 15px;
+    border: none;
+    color: white;
+}
