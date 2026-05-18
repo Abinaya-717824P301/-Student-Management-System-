@@ -1,6 +1,6 @@
 /* 🌌 GALAXY BACKGROUND */
 body {
-    margin: 10;
+    margin: 0;
     padding: 0;
     font-family: 'Poppins', sans-serif;
     background: radial-gradient(circle at 20% 30%, #1a2a6c, #000000 60%);
